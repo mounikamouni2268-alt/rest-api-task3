@@ -1,2 +1,11 @@
-# rest-api-task3
-REST API built with Node.js and Express.js with CRUD operations for user management - Task 3
+# REST API - Task 3
+Node.js and Express REST API with CRUD operations.
+## Run
+npm install
+npm start
+## Endpoints
+GET /users
+GET /users/:id
+POST /users
+PUT /users/:id
+DELETE /users/:id
