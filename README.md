@@ -1,11 +1,13 @@
 # REST API - Task 3
-Node.js and Express REST API with CRUD operations.
+Flask REST API with SQLite database and CRUD operations.
 ## Run
-npm install
-npm start
+pip install -r requirements.txt
+python app.py
+## Data Model
+User: id, name, email
 ## Endpoints
-GET /users
-GET /users/:id
-POST /users
-PUT /users/:id
-DELETE /users/:id
+GET /users - Get all users
+GET /users/<id> - Get user by ID
+POST /users - Create user, body: {"name":"Ravi","email":"ravi@gmail.com"}
+PUT /users/<id> - Update user
+DELETE /users/<id> - Delete user
